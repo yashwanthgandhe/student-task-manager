@@ -104,3 +104,7 @@ MongoDB connection credentials are stored in an environment file and excluded fr
 ## Author
 
 Developed as a full-stack software development internship assessment project using React, Node.js, Express and MongoDB.
+## Application Screenshot
+
+![Student Task Manager Dashboard](screenshots/task-manager-dashboard1.png)
+![Student Task Manager Dashboard](screenshots/task-manager-dashboard2.png)
