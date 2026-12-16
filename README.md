@@ -111,3 +111,51 @@ Developed as a full-stack software development internship assessment project usi
 
 ### 2. Task Management
 ![Task Management](screenshots/task-manager-dashboard1.png)
+
+## Code0 AI-Assisted Development
+
+I used the Code0 VS Code extension to review and understand my Student Task Manager application.
+
+### Activity 1: Mongoose Task Model Review
+- File reviewed: `server/models/Task.js`
+- Asked Code0 to explain schema fields, validation rules, and possible improvements.
+- Learned about required fields, trimming, maximum length, enum validation, default values, and timestamps.
+- Independently checked the suggestions against the existing application.
+
+### Activity 2: Express API Review
+- File reviewed: `server/routes/taskRoutes.js`
+- Asked Code0 to review GET, POST, PUT, and DELETE routes.
+- Learned about API validation, MongoDB operations, error handling, and security considerations.
+- Independently verified Mongoose validation and reviewed the suggested improvements.
+
+### My Learning
+Code0 helped me understand my existing code, identify potential improvements, and think about API security. I also learned to verify AI-generated suggestions before applying them.
+
+### Activity 3: React Frontend Review
+- File reviewed: `client/src/App.jsx`
+- Asked Code0 to explain React hooks, API calls, task creation, editing, deletion, filtering, and completion.
+- Learned how `useState` manages component data and `useEffect` loads tasks.
+- Identified potential improvements in error handling, loading feedback, performance, and accessibility.
+- Independently reviewed the suggestions without automatically applying changes.
+
+### Activity 4: Test Case Generation
+- Project reviewed: Student Task Manager.
+- Asked Code0 to generate 10 test cases covering frontend, backend APIs, validation, MongoDB persistence, and error handling.
+- Received test steps and expected results for creating, editing, deleting, completing, and filtering tasks.
+- Also received API test scenarios for GET, POST, PUT, and DELETE operations.
+- Reviewed the generated test cases and corrected inaccurate AI suggestions.
+- Used the test cases as a manual testing checklist.
+
+## Test Plan
+
+| Test Area | Test Scenarios |
+|---|---|
+| Frontend | Create, edit, delete, complete and filter tasks |
+| Backend | GET, POST, PUT and DELETE API requests |
+| Validation | Missing title and invalid priority |
+| MongoDB | Data persistence after server restart |
+| Error Handling | Non-existent task IDs and invalid ObjectIds |
+
+**Testing approach:** Manual testing using the browser and curl commands.
+
+**Note:** Test cases are documented separately from test results. Only executed tests are marked as passed.
